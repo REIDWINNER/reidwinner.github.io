@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>나의 하루 노트 - My Daily Note</title>
+<meta name="description" content="건강·비밀·다짐·생각·묵상·추억을 비밀번호로 잠가 내 폰 안에만 안전하게 기록하는 일기장. 모든 기록은 기기 안에만 암호화되어 저장됩니다.">
+<meta property="og:title" content="나의 하루 노트 - My Daily Note">
+<meta property="og:description" content="A private diary that keeps your health, secrets, promises, thoughts, reflections, and memories encrypted on your phone only.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://reidwinner.github.io/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232d4a3e'/%3E%3Cpath d='M9 10h14M9 16h14M9 22h9' stroke='%23f4efe6' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#222;
+    --ink-soft:#5c5c5c;
+    --ink-mute:#7a7a7a;
+    --paper:#fff;
+    --line:#e3e3e3;
+    --card:#faf8f4;
+    --accent:#2d4a3e;
+    --accent-soft:#eaf0ec;
+  }
+  *{box-sizing:border-box}
+  body{
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans KR",sans-serif;
+    max-width:720px;margin:0 auto;padding:24px 18px 60px;
+    line-height:1.65;color:var(--ink);background:var(--paper);
+    -webkit-text-size-adjust:100%;
+  }
+  a{color:var(--accent)}
+  h1{font-size:1.6rem;margin-bottom:.2rem;line-height:1.3;letter-spacing:-.01em}
+  h2{font-size:1.1rem;margin-top:1.8rem}
+  .meta{color:var(--ink-mute);font-size:.92rem}
+  nav{margin:1rem 0 2rem}
+  nav a{margin-right:1rem}
+  hr{margin:3rem 0;border:0;border-top:1px solid var(--line)}
+
+  header .name-en{font-size:1rem;color:var(--ink-soft);letter-spacing:.02em;margin:0 0 1.2rem}
+  .lead{font-size:1.06rem;margin:0}
+  .lead-en{margin:.5rem 0 0;font-size:.95rem;color:var(--ink-soft)}
+
+  ul.points{list-style:none;padding:0;margin:1.2rem 0 0}
+  ul.points li{
+    background:var(--card);border:1px solid var(--line);border-radius:10px;
+    padding:.85rem 1rem;margin:0 0 .6rem;
+  }
+  ul.points strong{display:block;font-weight:600}
+  ul.points .en{display:block;color:var(--ink-soft);font-size:.9rem;margin-top:.15rem}
+
+  .links{margin-top:1.6rem}
+  .link-row{
+    display:flex;flex-wrap:wrap;align-items:baseline;gap:.4rem .8rem;
+    padding:.7rem 0;border-top:1px solid var(--line);
+  }
+  .link-row:last-of-type{border-bottom:1px solid var(--line)}
+  .link-row .label{font-weight:600;min-width:9.5rem}
+  .link-row .sub{color:var(--ink-mute);font-size:.9rem}
+
+  .badge{
+    display:inline-flex;align-items:center;gap:.5rem;
+    border:1px dashed #c9c9c9;border-radius:10px;
+    padding:.5rem .85rem;color:var(--ink-mute);background:var(--card);
+    font-size:.92rem;cursor:default;
+  }
+  .badge .play{font-weight:600;color:#555}
+  .badge .soon{font-size:.85rem}
+
+  .note{
+    margin-top:2rem;padding:.9rem 1rem;border-left:3px solid #b9a888;
+    background:var(--card);border-radius:0 8px 8px 0;
+    font-size:.92rem;color:#4a4438;
+  }
+  .note .en{display:block;margin-top:.35rem;color:#6b6355}
+
+  footer{margin-top:2.6rem;color:var(--ink-mute);font-size:.88rem}
+  footer a{color:var(--ink-soft)}
+
+  @media (prefers-color-scheme:dark){
+    :root{
+      --ink:#e6e6e6;--ink-soft:#b9b9b9;--ink-mute:#9a9a9a;
+      --paper:#121212;--line:#2e2e2e;--card:#1a1a1a;
+      --accent:#8ab4f8;--accent-soft:#1d2620;
+    }
+    a{color:var(--accent)}
+    .note{border-left-color:#6b5f49;color:#cfc6b4}
+    .note .en{color:#a89e8b}
+    .badge{border-color:#3d3d3d}
+    .badge .play{color:#c9c9c9}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>나의 하루 노트</h1>
+  <p class="name-en" lang="en">My Daily Note</p>
+  <p class="lead" lang="ko">건강·비밀·다짐·생각·묵상·추억을 비밀번호로 잠가 내 폰 안에만 안전하게 기록하는 일기장</p>
+  <p class="lead-en" lang="en">A private diary that keeps your health, secrets, promises, thoughts, reflections, and memories encrypted on your phone only.</p>
+</header>
+
+<h2>핵심 <span class="meta">· Highlights</span></h2>
+<ul class="points">
+  <li>
+    <strong lang="ko">모든 기록은 휴대폰 안에만 암호화 저장</strong>
+    <span class="en" lang="en">All records are encrypted and stored on your device only</span>
+  </li>
+  <li>
+    <strong lang="ko">회원가입·로그인·광고 없음</strong>
+    <span class="en" lang="en">No sign-up, no login, no ads</span>
+  </li>
+  <li>
+    <strong lang="ko">인터넷 없이 동작</strong>
+    <span class="en" lang="en">Works completely offline</span>
+  </li>
+  <li>
+    <strong lang="ko">7개 언어 지원</strong>
+    <span class="en" lang="en">Supports 7 languages</span>
+  </li>
+</ul>
+
+<div class="links">
+  <div class="link-row">
+    <span class="label" lang="ko">개인정보처리방침</span>
+    <a href="/privacy/">개인정보처리방침 <span lang="en">· Privacy Policy</span></a>
+  </div>
+  <div class="link-row">
+    <span class="label">Google Play</span>
+    <span class="badge" aria-disabled="true">
+      <span class="play">Google Play</span>
+      <span class="soon" lang="ko">정식 출시 후 추가 예정</span>
+      <span class="soon" lang="en">Coming soon</span>
+    </span>
+  </div>
+  <div class="link-row">
+    <span class="label" lang="ko">문의 <span class="meta" lang="en">Contact</span></span>
+    <a href="mailto:reidwinner@gmail.com">reidwinner@gmail.com</a>
+  </div>
+</div>
+
+<p class="note" lang="ko">
+  건강 기록 기능은 의료 기기가 아니며, 의학적 진단이나 치료를 대신하지 않습니다. 몸 상태가 걱정될 때는 의료기관에서 진료를 받으세요.
+  <span class="en" lang="en">The health record features are not a medical device and do not replace medical diagnosis or treatment. If you are concerned about your health, please see a doctor.</span>
+</p>
+
+<footer>
+  <div><a href="/privacy/">개인정보처리방침 · Privacy Policy</a></div>
+  <div><a href="mailto:reidwinner@gmail.com">reidwinner@gmail.com</a></div>
+</footer>
+
+</body>
+</html>
